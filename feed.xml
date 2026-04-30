@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Advantage Air Duct & Dryer Vent cleaning Services - Dryer Vent Cleaning News</title>
+    <link>https://{username}.github.io/{repo}</link>
+    <description>Latest dryer vent cleaning news and tips from Advantage Air Duct & Dryer Vent cleaning Services in Naples, FL.</description>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 30 Apr 2026 09:55:14 GMT</lastBuildDate>
+    <atom:link href="https://{username}.github.io/{repo}/feed.xml" rel="self" type="application/rss+xml"/>
+    <managingEditor>info@advantageairductcleaningservices.com (Advantage Air Duct & Dryer Vent cleaning Services)</managingEditor>
+    <webMaster>info@advantageairductcleaningservices.com (Advantage Air Duct & Dryer Vent cleaning Services)</webMaster>
+    
+  </channel>
+</rss>
